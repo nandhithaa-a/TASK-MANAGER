@@ -1,0 +1,17 @@
+# Virtual Environment
+myenv/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Editor/IDE Files
+.vscode/
+.idea/
+
+# Local Data (Crucial for a clean repo)
+/backend/database.json
+
+# Frontend Local Server Files
+*.log

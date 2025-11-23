@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow: Minimal Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">TaskFlow</div>
+            
+            <nav class="nav-menu">
+                <ul id="mainFilters">
+                    <li class="active"><a href="#" data-filter-type="all" id="filterAll">All Tasks</a></li>
+                    <li><a href="#" data-filter-type="today" id="filterToday">Today</a></li>
+                    <li><a href="#" data-filter-type="upcoming" id="filterUpcoming">Upcoming</a></li>
+                    <li><a href="#" data-filter-type="completed" id="filterCompleted">Completed</a></li>
+                </ul>
+            </nav>
+
+            <div class="calendar-view">
+                <label for="calendarDate" class="sidebar-heading" style="color: var(--primary-text); font-weight: 600; display: block; margin-bottom: 10px;">Filter by Date</label>
+                <input type="date" id="calendarDate" style="width: 100%;" />
+            </div>
+
+        </aside>
+
+        <main class="main-content">
+            <header class="main-header">
+                <h1 id="mainTitle">All Tasks</h1>
+            </header>
+
+            <section class="task-input-section">
+                <input type="text" id="newTaskInput" placeholder="Add a new task...">
+                <input type="date" id="newTaskDate" title="Due Date"> 
+                <button id="addTaskButton">Add Task</button>
+            </section>
+
+            <section class="task-list-section">
+                <div id="taskList" class="task-list">
+                    </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
